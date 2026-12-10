@@ -42,6 +42,43 @@
       "games.title": "Our games",
       "game.soon": "Coming Soon",
       "gomoku.tagline": "A timeless strategy game, reimagined.",
+      "game.testing": "Testing before release",
+      "gomoku.intro": "Place your stones, read your opponent and be the first to get five in a row. A calm, hand-painted take on the classic strategy game – easy to learn, hard to master.",
+      "gomoku.price": "Free to play with ads. Optional one-time purchases – no subscriptions.",
+      "gomoku.f.campaign.t": "A campaign with ten opponents",
+      "gomoku.f.campaign.d": "Travel across a painted map and face ten masters, each with a personality, a story and a style of play of their own.",
+      "gomoku.f.modes.t": "Solo or with a friend",
+      "gomoku.f.modes.d": "Play a relaxed game against the Wanderer or challenge a friend on the same device.",
+      "gomoku.f.daily.t": "Daily challenges",
+      "gomoku.f.daily.d": "Three new challenges every day, with bonus XP for completing all of them.",
+      "gomoku.f.custom.t": "Level up and customize",
+      "gomoku.f.custom.d": "Unlock stones made of rare materials, engravings and hand-painted backgrounds – each with a day and a night version.",
+      "gomoku.f.relax.t": "Designed to relax",
+      "gomoku.f.relax.d": "Calm music, soft sounds, a clean look and an optional hint when you are stuck.",
+      "gomoku.f.offline.t": "Play offline",
+      "gomoku.f.offline.d": "No account needed – your progress is stored on your device.",
+      "gomoku.gallery": "Trailer & screenshots",
+      "gomoku.trailer": "Gomoku: Ascension trailer",
+      "gallery.prev": "Scroll back",
+      "gallery.next": "Scroll forward",
+      "lightbox.label": "Screenshot",
+      "lightbox.close": "Close",
+      "lightbox.prev": "Previous",
+      "lightbox.next": "Next",
+      "shot.menu": "Main menu",
+      "shot.board": "A game in progress",
+      "shot.map": "Campaign map",
+      "shot.boss": "Campaign opponent Kaede",
+      "shot.closeup": "Close-up of the stones",
+      "shot.materials": "Stone materials",
+      "shot.engravings": "Stone engravings",
+      "shot.backgrounds": "Hand-painted backgrounds",
+      "shot.darkMenu": "Main menu at night",
+      "shot.darkBoard": "A game at night",
+      "shot.darkCloseup": "Close-up of the stones at night",
+      "shot.daily": "Daily challenges",
+      "shot.profile": "Player profile and statistics",
+      "shot.progression": "Level progression",
       "store.apple.label": "Download on the",
       "store.apple.soon": "Coming soon to the",
       "store.google.label": "Get it on",
@@ -102,7 +139,7 @@
       "support.report.5": "<strong>Screenshots or screen recordings</strong> – if possible.",
       "support.report.note": "Please don't send passwords or other sensitive personal data. Information you send by e-mail is used only to handle your request — see our <a href=\"privacy.html\">Privacy Policy</a>.",
       "support.games.h": "Game-specific support",
-      "support.gomoku.meta": "Platforms: iOS, Android · Status: Coming Soon",
+      "support.gomoku.meta": "Platforms: iOS, Android · Status: Testing before release",
       "support.faq1.q": "When will the game be available?",
       "support.faq1.a": "Gomoku: Ascension is currently in development. Store links will appear on the <a href=\"./#gomoku-ascension\">games page</a> as soon as it is released.",
       "support.faq2.q": "I found a bug or have a problem with the game.",
@@ -150,6 +187,43 @@
       "games.title": "Unsere Spiele",
       "game.soon": "Demnächst",
       "gomoku.tagline": "Ein zeitloses Strategiespiel, neu interpretiert.",
+      "game.testing": "Testphase vor Release",
+      "gomoku.intro": "Setze deine Steine, durchschaue deinen Gegner und bilde als Erster eine Reihe aus fünf. Der Strategie-Klassiker in einer ruhigen, handgemalten Welt – schnell gelernt, schwer gemeistert.",
+      "gomoku.price": "Kostenlos und werbefinanziert. Optionale Einmalkäufe – ohne Abos.",
+      "gomoku.f.campaign.t": "Eine Kampagne mit zehn Gegnern",
+      "gomoku.f.campaign.d": "Reise über eine gemalte Karte und tritt gegen zehn Meister an – jeder mit eigener Persönlichkeit, eigener Geschichte und eigenem Spielstil.",
+      "gomoku.f.modes.t": "Allein oder zu zweit",
+      "gomoku.f.modes.d": "Spiele eine entspannte Partie gegen den Wanderer oder fordere jemanden auf demselben Gerät heraus.",
+      "gomoku.f.daily.t": "Tägliche Herausforderungen",
+      "gomoku.f.daily.d": "Jeden Tag drei neue Herausforderungen – mit Bonus-XP, wenn du alle schaffst.",
+      "gomoku.f.custom.t": "Aufsteigen und anpassen",
+      "gomoku.f.custom.d": "Schalte Steine aus seltenen Materialien, Gravuren und handgemalte Hintergründe frei – jeweils in einer Tag- und einer Nachtversion.",
+      "gomoku.f.relax.t": "Zum Entspannen gemacht",
+      "gomoku.f.relax.d": "Ruhige Musik, sanfte Klänge, ein klares Design und ein optionaler Hinweis, wenn du nicht weiterweißt.",
+      "gomoku.f.offline.t": "Offline spielen",
+      "gomoku.f.offline.d": "Kein Konto nötig – dein Fortschritt wird auf deinem Gerät gespeichert.",
+      "gomoku.gallery": "Trailer & Screenshots",
+      "gomoku.trailer": "Trailer zu Gomoku: Ascension",
+      "gallery.prev": "Zurückblättern",
+      "gallery.next": "Weiterblättern",
+      "lightbox.label": "Screenshot",
+      "lightbox.close": "Schließen",
+      "lightbox.prev": "Vorheriges Bild",
+      "lightbox.next": "Nächstes Bild",
+      "shot.menu": "Hauptmenü",
+      "shot.board": "Eine laufende Partie",
+      "shot.map": "Kampagnenkarte",
+      "shot.boss": "Kampagnengegnerin Kaede",
+      "shot.closeup": "Nahaufnahme der Steine",
+      "shot.materials": "Stein-Materialien",
+      "shot.engravings": "Stein-Gravuren",
+      "shot.backgrounds": "Handgemalte Hintergründe",
+      "shot.darkMenu": "Hauptmenü bei Nacht",
+      "shot.darkBoard": "Eine Partie bei Nacht",
+      "shot.darkCloseup": "Nahaufnahme der Steine bei Nacht",
+      "shot.daily": "Tägliche Herausforderungen",
+      "shot.profile": "Spielerprofil und Statistiken",
+      "shot.progression": "Level-Fortschritt",
       "store.apple.label": "Laden im",
       "store.apple.soon": "Demnächst im",
       "store.google.label": "Jetzt bei",
@@ -210,7 +284,7 @@
       "support.report.5": "<strong>Screenshots oder Bildschirmaufnahmen</strong> – falls möglich.",
       "support.report.note": "Bitte sende keine Passwörter oder andere sensible persönliche Daten. Angaben, die du uns per E-Mail schickst, verwenden wir nur zur Bearbeitung deiner Anfrage – siehe unsere <a href=\"privacy.html#de\">Datenschutzerklärung</a>.",
       "support.games.h": "Support zu einzelnen Spielen",
-      "support.gomoku.meta": "Plattformen: iOS, Android · Status: Demnächst",
+      "support.gomoku.meta": "Plattformen: iOS, Android · Status: Testphase vor Release",
       "support.faq1.q": "Wann erscheint das Spiel?",
       "support.faq1.a": "Gomoku: Ascension befindet sich derzeit in Entwicklung. Die Store-Links erscheinen auf der <a href=\"./#gomoku-ascension\">Spieleseite</a>, sobald das Spiel veröffentlicht ist.",
       "support.faq2.q": "Ich habe einen Fehler gefunden oder ein Problem mit dem Spiel.",
@@ -413,6 +487,92 @@
     revealEls.forEach(function (el) { io.observe(el); });
   } else {
     revealEls.forEach(function (el) { el.classList.add("is-visible"); });
+  }
+
+  /* ---- Gallery strip: arrow buttons scroll by roughly one view ---- */
+  document.querySelectorAll(".gallery").forEach(function (gallery) {
+    var strip = gallery.querySelector(".gallery-strip");
+    var prev = gallery.querySelector("[data-gallery-prev]");
+    var next = gallery.querySelector("[data-gallery-next]");
+    if (!strip || !prev || !next) return;
+    var step = function (dir) {
+      // Jump to the item closest to ~80 % of a view further, so items never end up cut in half
+      var goal = strip.scrollLeft + dir * strip.clientWidth * 0.8;
+      var best = 0;
+      Array.prototype.forEach.call(strip.children, function (item) {
+        var x = item.offsetLeft - strip.firstElementChild.offsetLeft;
+        if (Math.abs(x - goal) < Math.abs(best - goal)) best = x;
+      });
+      best = Math.max(0, Math.min(best, strip.scrollWidth - strip.clientWidth));
+      strip.scrollTo({ left: best, behavior: "smooth" });
+    };
+    var update = function () {
+      prev.disabled = strip.scrollLeft <= 2;
+      next.disabled = strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 2;
+    };
+    prev.addEventListener("click", function () { step(-1); });
+    next.addEventListener("click", function () { step(1); });
+    strip.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  });
+
+  /* ---- Lightbox for [data-lightbox] links (grouped by attribute value) ---- */
+  var box = document.querySelector(".lightbox");
+  if (box) {
+    var boxImg = box.querySelector(".lightbox-img");
+    var boxCap = box.querySelector(".lightbox-caption");
+    var group = [];
+    var index = 0;
+    var lastFocus = null;
+    var show = function (i) {
+      index = (i + group.length) % group.length;
+      var link = group[index];
+      var thumb = link.querySelector("img");
+      var label = thumb ? thumb.getAttribute("alt") : "";
+      boxImg.src = link.getAttribute("href");
+      boxImg.alt = label;
+      boxCap.textContent = label + "  ·  " + (index + 1) + " / " + group.length;
+    };
+    var open = function (link) {
+      var name = link.getAttribute("data-lightbox");
+      group = Array.prototype.slice.call(document.querySelectorAll('[data-lightbox="' + name + '"]'));
+      lastFocus = link;
+      show(group.indexOf(link));
+      box.hidden = false;
+      document.body.classList.add("lightbox-open");
+      box.querySelector("[data-lightbox-close]").focus();
+    };
+    var close = function () {
+      box.hidden = true;
+      document.body.classList.remove("lightbox-open");
+      boxImg.removeAttribute("src");
+      if (lastFocus) lastFocus.focus();
+    };
+    document.addEventListener("click", function (e) {
+      var link = e.target.closest("[data-lightbox]");
+      if (!link || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      open(link);
+    });
+    box.querySelector("[data-lightbox-close]").addEventListener("click", close);
+    box.querySelector("[data-lightbox-prev]").addEventListener("click", function () { show(index - 1); });
+    box.querySelector("[data-lightbox-next]").addEventListener("click", function () { show(index + 1); });
+    box.addEventListener("click", function (e) { if (e.target === box || e.target.classList.contains("lightbox-figure")) close(); });
+    document.addEventListener("keydown", function (e) {
+      if (box.hidden) return;
+      if (e.key === "Escape") close();
+      else if (e.key === "ArrowLeft") show(index - 1);
+      else if (e.key === "ArrowRight") show(index + 1);
+    });
+    var touchX = null;
+    box.addEventListener("touchstart", function (e) { touchX = e.touches[0].clientX; }, { passive: true });
+    box.addEventListener("touchend", function (e) {
+      if (touchX === null) return;
+      var dx = e.changedTouches[0].clientX - touchX;
+      touchX = null;
+      if (Math.abs(dx) > 50) show(index + (dx < 0 ? 1 : -1));
+    }, { passive: true });
   }
 
   /* ---- Current year ---- */

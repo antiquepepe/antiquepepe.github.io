@@ -30,14 +30,26 @@ antiquepepe.github.io/
     ├── images/       general images (empty)
     ├── fonts/        empty – the site uses the system font stack
     └── games/
-        └── gomoku/
+        ├── gomoku/
+        │   ├── cover.jpg                  store feature graphic (1600×781)
+        │   ├── trailer.mp4                portrait trailer (1080×1920)
+        │   └── screenshots/
+        │       ├── 01-main-menu.jpg …     small versions (360×640)
+        │       └── full/01-main-menu.jpg … full size for the lightbox (1080×1920)
+        ├── project-anomaly/
+        │   ├── cover.jpg                  ← add (1600×1000 recommended)
+        │   └── screenshots/screenshot-1.jpg … screenshot-4.jpg   ← add (1920×1080)
+        └── project-conquest/
             ├── cover.jpg                  ← add (1600×1000 recommended)
-            └── screenshots/
-                ├── screenshot-1.jpg … screenshot-4.jpg   ← add (1080×1920 portrait)
+            └── screenshots/screenshot-1.jpg … screenshot-4.jpg   ← add (1080×1920)
 ```
 
 Missing images show a neutral placeholder automatically. As soon as a file with
 the exact name above exists, it is displayed – no code change needed.
+
+The Gomoku images were made from `Project Gomoku/Store Screenshots` and the
+feature graphic. Any link with `data-lightbox="<group>"` opens its `href` in the
+lightbox; all links of the same group can be stepped through.
 
 ## Common edits
 

@@ -15,8 +15,8 @@
   <meta property="og:description" content="Crafting unique gaming experiences.">
   <meta property="og:url" content="https://antiquepepe.github.io/">
   <meta property="og:image" content="https://antiquepepe.github.io/assets/logos/icon-512.png">
-  <link rel="stylesheet" href="style.css?v=7">
-  <script src="script.js?v=7" defer></script>
+  <link rel="stylesheet" href="style.css?v=8">
+  <script src="script.js?v=8" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
@@ -90,12 +90,14 @@
           <article class="game-card reveal" id="gomoku-ascension">
             <div class="game-body">
               <div class="game-meta">
-                <span class="tag tag-status" data-i18n="game.soon">Coming Soon</span>
+                <span class="tag tag-status" data-i18n="game.testing">Testing before release</span>
                 <span class="tag">iOS</span>
                 <span class="tag">Android</span>
               </div>
               <h3 class="game-title">Gomoku: Ascension</h3>
               <p class="game-tagline" data-i18n="gomoku.tagline">A timeless strategy game, reimagined.</p>
+              <p class="game-intro" data-i18n="gomoku.intro">Place your stones, read your opponent and be the first to get five in a row. A calm, hand-painted take on the classic strategy game – easy to learn, hard to master.</p>
+              <p class="game-note" data-i18n="gomoku.price">Free to play with ads. Optional one-time purchases – no subscriptions.</p>
 
               <div class="store-buttons">
                 <a class="store-btn is-disabled" data-store-link data-href="" aria-disabled="true">
@@ -110,29 +112,88 @@
             </div>
 
             <div class="game-media">
-              <div class="media-frame media-cover">
-                <img src="assets/games/gomoku/cover.jpg" alt="Gomoku: Ascension cover art" data-i18n-attr="alt:media.coverAlt" width="1600" height="1000" decoding="async">
+              <div class="media-frame media-cover media-cover-wide">
+                <img src="assets/games/gomoku/cover.jpg" alt="Gomoku: Ascension cover art" data-i18n-attr="alt:media.coverAlt" width="1600" height="781" decoding="async">
                 <div class="placeholder" aria-hidden="true">
                   <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>
                   <span data-i18n="media.cover">Cover art coming soon</span>
                 </div>
               </div>
+              <!-- Screenshots: small versions in screenshots/, full size in screenshots/full/ (same file name).
+                   Clicking any [data-lightbox] opens it large; the lightbox steps through all of them. -->
               <div class="screenshots" aria-label="Screenshots" data-i18n-attr="aria-label:media.shots">
-                <div class="media-frame">
-                  <img src="assets/games/gomoku/screenshots/screenshot-1.jpg" alt="Gomoku: Ascension screenshot 1" loading="lazy" decoding="async" width="1080" height="1920">
-                  <div class="placeholder" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/></svg><span data-i18n="media.shot">Soon</span></div>
+                <a class="media-frame" href="assets/games/gomoku/screenshots/full/01-main-menu.jpg" data-lightbox="gomoku">
+                  <img src="assets/games/gomoku/screenshots/01-main-menu.jpg" alt="Main menu" data-i18n-attr="alt:shot.menu" loading="lazy" decoding="async" width="360" height="640">
+                </a>
+                <a class="media-frame" href="assets/games/gomoku/screenshots/full/03-campaign-map.jpg" data-lightbox="gomoku">
+                  <img src="assets/games/gomoku/screenshots/03-campaign-map.jpg" alt="Campaign map" data-i18n-attr="alt:shot.map" loading="lazy" decoding="async" width="360" height="640">
+                </a>
+                <a class="media-frame" href="assets/games/gomoku/screenshots/full/04-boss-card.jpg" data-lightbox="gomoku">
+                  <img src="assets/games/gomoku/screenshots/04-boss-card.jpg" alt="Campaign opponent Kaede" data-i18n-attr="alt:shot.boss" loading="lazy" decoding="async" width="360" height="640">
+                </a>
+                <a class="media-frame" href="assets/games/gomoku/screenshots/full/10-dark-board.jpg" data-lightbox="gomoku">
+                  <img src="assets/games/gomoku/screenshots/10-dark-board.jpg" alt="A game at night" data-i18n-attr="alt:shot.darkBoard" loading="lazy" decoding="async" width="360" height="640">
+                </a>
+              </div>
+            </div>
+
+            <div class="game-extra">
+              <ul class="feature-grid">
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>
+                  <h4 data-i18n="gomoku.f.campaign.t">A campaign with ten opponents</h4>
+                  <p data-i18n="gomoku.f.campaign.d">Travel across a painted map and face ten masters, each with a personality, a story and a style of play of their own.</p>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17.5 14.5c2.2.3 3.6 1.9 4 4.5"/></svg>
+                  <h4 data-i18n="gomoku.f.modes.t">Solo or with a friend</h4>
+                  <p data-i18n="gomoku.f.modes.d">Play a relaxed game against the Wanderer or challenge a friend on the same device.</p>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg>
+                  <h4 data-i18n="gomoku.f.daily.t">Daily challenges</h4>
+                  <p data-i18n="gomoku.f.daily.d">Three new challenges every day, with bonus XP for completing all of them.</p>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="12" r="4.5"/><circle cx="16" cy="12" r="4.5"/></svg>
+                  <h4 data-i18n="gomoku.f.custom.t">Level up and customize</h4>
+                  <p data-i18n="gomoku.f.custom.d">Unlock stones made of rare materials, engravings and hand-painted backgrounds – each with a day and a night version.</p>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+                  <h4 data-i18n="gomoku.f.relax.t">Designed to relax</h4>
+                  <p data-i18n="gomoku.f.relax.d">Calm music, soft sounds, a clean look and an optional hint when you are stuck.</p>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0M5.5 12a10 10 0 0 1 13 0M9 15.5a5 5 0 0 1 6 0"/><circle cx="12" cy="19" r="1"/><path d="M3 3l18 18"/></svg>
+                  <h4 data-i18n="gomoku.f.offline.t">Play offline</h4>
+                  <p data-i18n="gomoku.f.offline.d">No account needed – your progress is stored on your device.</p>
+                </li>
+              </ul>
+
+              <div class="gallery">
+                <div class="gallery-head">
+                  <h4 data-i18n="gomoku.gallery">Trailer &amp; screenshots</h4>
+                  <div class="gallery-nav">
+                    <button type="button" class="gallery-btn" data-gallery-prev aria-label="Scroll back" data-i18n-attr="aria-label:gallery.prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+                    <button type="button" class="gallery-btn" data-gallery-next aria-label="Scroll forward" data-i18n-attr="aria-label:gallery.next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+                  </div>
                 </div>
-                <div class="media-frame">
-                  <img src="assets/games/gomoku/screenshots/screenshot-2.jpg" alt="Gomoku: Ascension screenshot 2" loading="lazy" decoding="async" width="1080" height="1920">
-                  <div class="placeholder" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/></svg><span data-i18n="media.shot">Soon</span></div>
-                </div>
-                <div class="media-frame">
-                  <img src="assets/games/gomoku/screenshots/screenshot-3.jpg" alt="Gomoku: Ascension screenshot 3" loading="lazy" decoding="async" width="1080" height="1920">
-                  <div class="placeholder" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/></svg><span data-i18n="media.shot">Soon</span></div>
-                </div>
-                <div class="media-frame">
-                  <img src="assets/games/gomoku/screenshots/screenshot-4.jpg" alt="Gomoku: Ascension screenshot 4" loading="lazy" decoding="async" width="1080" height="1920">
-                  <div class="placeholder" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/></svg><span data-i18n="media.shot">Soon</span></div>
+                <div class="gallery-strip">
+                  <div class="gallery-item gallery-video">
+                    <span class="gallery-badge">Trailer</span>
+                    <video src="assets/games/gomoku/trailer.mp4" poster="assets/games/gomoku/screenshots/01-main-menu.jpg" controls playsinline preload="none" width="1080" height="1920" aria-label="Gomoku: Ascension trailer" data-i18n-attr="aria-label:gomoku.trailer"></video>
+                  </div>
+                  <a class="gallery-item" href="assets/games/gomoku/screenshots/full/02-solo-board.jpg" data-lightbox="gomoku"><img src="assets/games/gomoku/screenshots/02-solo-board.jpg" alt="A game in progress" data-i18n-attr="alt:shot.board" loading="lazy" decoding="async" width="360" height="640"></a>
+                  <a class="gallery-item" href="assets/games/gomoku/screenshots/full/05-stones-closeup.jpg" data-lightbox="gomoku"><img src="assets/games/gomoku/screenshots/05-stones-closeup.jpg" alt="Close-up of the stones" data-i18n-attr="alt:shot.closeup" loading="lazy" decoding="async" width="360" height="640"></a>
+                  <a class="gallery-item" href="assets/games/gomoku/screenshots/full/06-stone-materials.jpg" data-lightbox="gomoku"><img src="assets/games/gomoku/screenshots/06-stone-materials.jpg" alt="Stone materials" data-i18n-attr="alt:shot.materials" loading="lazy" decoding="async" width="360" height="640"></a>
+                  <a class="gallery-item" href="assets/games/gomoku/screenshots/full/07-engravings.jpg" data-lightbox="gomoku"><img src="assets/games/gomoku/screenshots/07-engravings.jpg" alt="Stone engravings" data-i18n-attr="alt:shot.engravings" loading="lazy" decoding="async" width="360" height="640"></a>
+                  <a class="gallery-item" href="assets/games/gomoku/screenshots/full/08-backgrounds.jpg" data-lightbox="gomoku"><img src="assets/games/gomoku/screenshots/08-backgrounds.jpg" alt="Hand-painted backgrounds" data-i18n-attr="alt:shot.backgrounds" loading="lazy" decoding="async" width="360" height="640"></a>
+                  <a class="gallery-item" href="assets/games/gomoku/screenshots/full/09-dark-menu.jpg" data-lightbox="gomoku"><img src="assets/games/gomoku/screenshots/09-dark-menu.jpg" alt="Main menu at night" data-i18n-attr="alt:shot.darkMenu" loading="lazy" decoding="async" width="360" height="640"></a>
+                  <a class="gallery-item" href="assets/games/gomoku/screenshots/full/11-dark-closeup.jpg" data-lightbox="gomoku"><img src="assets/games/gomoku/screenshots/11-dark-closeup.jpg" alt="Close-up of the stones at night" data-i18n-attr="alt:shot.darkCloseup" loading="lazy" decoding="async" width="360" height="640"></a>
+                  <a class="gallery-item" href="assets/games/gomoku/screenshots/full/12-dark-daily.jpg" data-lightbox="gomoku"><img src="assets/games/gomoku/screenshots/12-dark-daily.jpg" alt="Daily challenges" data-i18n-attr="alt:shot.daily" loading="lazy" decoding="async" width="360" height="640"></a>
+                  <a class="gallery-item" href="assets/games/gomoku/screenshots/full/13-dark-profile.jpg" data-lightbox="gomoku"><img src="assets/games/gomoku/screenshots/13-dark-profile.jpg" alt="Player profile and statistics" data-i18n-attr="alt:shot.profile" loading="lazy" decoding="async" width="360" height="640"></a>
+                  <a class="gallery-item" href="assets/games/gomoku/screenshots/full/14-dark-progression.jpg" data-lightbox="gomoku"><img src="assets/games/gomoku/screenshots/14-dark-progression.jpg" alt="Level progression" data-i18n-attr="alt:shot.progression" loading="lazy" decoding="async" width="360" height="640"></a>
                 </div>
               </div>
             </div>
@@ -324,5 +385,15 @@
       <p class="copyright">© <span data-year>2026</span> AntiquePepe. <span data-i18n="footer.rights">All rights reserved.</span></p>
     </div>
   </footer>
+  <!-- Screenshot lightbox (filled by script.js) -->
+  <div class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot" data-i18n-attr="aria-label:lightbox.label">
+    <button type="button" class="lightbox-btn lightbox-close" data-lightbox-close aria-label="Close" data-i18n-attr="aria-label:lightbox.close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <button type="button" class="lightbox-btn lightbox-prev" data-lightbox-prev aria-label="Previous" data-i18n-attr="aria-label:lightbox.prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+    <figure class="lightbox-figure">
+      <img class="lightbox-img" alt="">
+      <figcaption class="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-btn lightbox-next" data-lightbox-next aria-label="Next" data-i18n-attr="aria-label:lightbox.next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+  </div>
 </body>
 </html>
