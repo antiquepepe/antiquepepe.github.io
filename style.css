@@ -475,7 +475,7 @@ a.store-btn[href]:hover { border-color: rgba(255, 255, 255, 0.4); transform: tra
 /* ---------- Footer ---------- */
 
 .site-footer { border-top: 1px solid var(--line); padding: 56px 0 40px; font-size: 14px; color: var(--text-muted); }
-.footer-inner { display: flex; justify-content: space-between; align-items: flex-start; gap: 32px; flex-wrap: wrap; }
+.footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px 32px; flex-wrap: wrap; }
 .footer-brand { display: flex; align-items: center; gap: 12px; color: var(--text); font-weight: 600; text-decoration: none; }
 .footer-brand img { height: 28px; width: auto; }
 .footer-brand .footer-wordmark { height: 15px; }
@@ -483,6 +483,30 @@ a.store-btn[href]:hover { border-color: rgba(255, 255, 255, 0.4); transform: tra
 .footer-links a { text-decoration: none; transition: color 0.2s var(--ease); }
 .footer-links a:hover { color: var(--text); }
 .footer-links a.is-disabled { opacity: 0.45; cursor: not-allowed; }
+
+/* Social icons — outline only, transparent background */
+.social-links { display: flex; align-items: center; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.social-links a {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  color: var(--text-muted);
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  transition: color 0.2s var(--ease), border-color 0.2s var(--ease), transform 0.2s var(--ease);
+}
+.social-links a:hover { color: var(--text); border-color: var(--accent-bright); transform: translateY(-1px); }
+.social-links svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.social-links svg .dot { fill: currentColor; stroke: none; }
 .copyright { margin: 40px 0 0; color: var(--text-faint); font-size: 13px; }
 
 /* ---------- Legal / content pages ---------- */

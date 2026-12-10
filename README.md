@@ -45,8 +45,9 @@ the exact name above exists, it is displayed – no code change needed.
 `data-href=""` attribute of the App Store / Google Play button. An empty value keeps
 the button disabled ("Coming soon to …").
 
-**Instagram** – in the footer of each page, put the profile URL into `data-href=""`
-of the Instagram link (4 files: index, privacy, imprint, support).
+**Social links** – Instagram, YouTube and TikTok are outline icons in the footer
+(`<ul class="social-links">`, 4 files: index, privacy, imprint, support). To add one,
+copy an `<li>` there and draw a simple 24×24 outline SVG.
 
 **Support e-mail** – in `support.html`, fill `<meta name="support-email" content="">`.
 All "Write an e-mail" links activate automatically. Also replace the e-mail placeholders

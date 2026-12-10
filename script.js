@@ -27,6 +27,7 @@
       "footer.imprint": "Legal Notice",
       "footer.support": "Support",
       "footer.rights": "All rights reserved.",
+      "social.label": "Social media",
       "soon": "Coming soon",
       "home": "AntiquePepe – Home",
 
@@ -134,6 +135,7 @@
       "footer.imprint": "Impressum",
       "footer.support": "Support",
       "footer.rights": "Alle Rechte vorbehalten.",
+      "social.label": "Soziale Medien",
       "soon": "Demnächst",
       "home": "AntiquePepe – Startseite",
 
