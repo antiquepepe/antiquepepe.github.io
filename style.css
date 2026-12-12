@@ -804,3 +804,6 @@ details.faq > div { padding: 0 0 18px; }
   border-radius: 999px;
   pointer-events: none;
 }
+
+/* Paused project: muted amber instead of the green "active" status */
+.tag-status.tag-paused { border-color: rgba(214, 170, 92, 0.45); background: rgba(214, 170, 92, 0.1); color: #e0bd7f; }
